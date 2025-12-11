@@ -4,61 +4,79 @@ MyPortfolio es mi CV digital interactivo, desarrollado con HTML, CSS y JavaScrip
 
 🌐 Demo en vivo
 
-https://sambuchito.github.io/myportfolio/
+https://sambuchito.github.io/front-proyecto-final/
 
-🛠 Tecnologías
+Este proyecto es una aplicación web construida principalmente con [Framework/Librería principal, ej: React, Angular, Vue.js] y [Lenguaje de programación, ej: TypeScript, JavaScript].
 
-HTML5 – Estructura semántica y accesible
+🛠️ Tecnologías Utilizadas
 
-CSS3 – Diseño moderno, responsivo y animaciones suaves
+Una lista de las principales tecnologías y herramientas utilizadas en el desarrollo de este frontend:
 
-JavaScript – Interactividad, carrusel de proyectos y efectos dinámicos
+Framework/Librería (React v18.2.0): El corazón de la interfaz de usuario.
 
-Google Fonts (Poppins) – Tipografía limpia y legible
+Lenguaje (TypeScript v5.0.4) Para la lógica de programación.
 
-📁 Estructura del proyecto
-myportfolio/
-├── index.html           # Página principal
-├── styles/
-│   ├── general.css      # Estilos generales
-│   ├── carousel.css     # Carrusel de proyectos
-│   ├── icons.css        # Iconos y logos
-│   └── mobile.css       # Ajustes para pantallas pequeñas
-├── js/
-│   ├── scroll.js        # Scroll suave y navegación
-│   └── slider.js        # Funcionalidad del carrusel
-└── assets/
-    └── images/          # Imágenes del portfolio y logos
+Librería de Estilos/CSS Framework: Para la definición de estilos.
 
-✨ Características destacadas
+Empaquetador/Bundler,(Vite): Para compilar y servir la aplicación.
 
-Diseño responsivo y adaptativo a cualquier pantalla
+⚙️ Configuración y Ejecución Local
+Sigue estos pasos para levantar la aplicación en tu entorno de desarrollo local.
 
-Carrusel interactivo para mostrar proyectos
+1. Requisitos Previos
+Asegúrate de tener instalado:
 
-Sección de skills y experiencia profesional
+Node.js ([Versión recomendada, ej: v18+])
 
-Enlaces a redes sociales y correo de contacto
+npm o Yarn o pnpm (el gestor de paquetes que uses)
 
-Animaciones y transiciones suaves que mejoran la experiencia de usuario
+2. InstalaciónClona el repositorio e instala las dependencias:
 
-⚡ Instalación rápida
+Bash
 
-Clonar el repositorio:
+# Clona el repositorio (si aún no lo has hecho)
+git clone https://github.com/sambuchito/front-proyecto-final.git
+cd front-proyecto-final/  # Ajusta si es necesario
 
-git clone https://github.com/sambuchito/myportfolio.git
+# Instala las dependencias (elige el comando que corresponda)
+npm install
+# o
+yarn install
+# o
+pnpm install
 
 
-Abrir index.html en tu navegador.
+3. Variables de Entorno
 
-🎨 Personalización
+Este proyecto requiere ciertas variables de entorno para funcionar correctamente. Crea un archivo llamado .env en la raíz del proyecto y añade las siguientes variables (ajusta los nombres y valores según tu configuración):
 
-Editar index.html para actualizar tu información personal y proyectos
+# Ejemplo de variables de entorno
 
-Reemplazar imágenes en assets/images con tus propias fotos o logos
+VITE_API_BASE_URL="http://localhost:8080/api"
+VITE_OTHER_SERVICE_KEY="tu_clave_aqui"
 
-Modificar estilos en los archivos dentro de styles/ para cambiar colores, tipografía o animaciones
 
-🚀 Inspiración y contribuciones
+4. Ejecución del Proyecto
 
-Este proyecto sirve como portfolio personal, pero también puede ser usado como base para tu propio CV digital o inspiración para otros proyectos web.
+Ejecuta el siguiente comando para iniciar la aplicación en modo desarrollo:
+Bash
+# Generalmente, el script de desarrollo es 'dev' o 'start'
+npm run dev
+# o
+yarn dev
+# o
+pnpm dev
+
+La aplicación estará disponible en http://localhost:5173.
+
+🧪 Scripts Principales
+
+Los siguientes scripts están definidos en package.json:
+
+Script	        Descripción					
+
+dev	            Inicia la aplicación en modo desarrollo.					
+build	        Compila la aplicación para producción. Los archivos generados se encuentran en la carpeta dist/.					
+test	        Ejecuta las pruebas unitarias y de integración.					
+lint	        Ejecuta el linter para revisar la calidad del código.					
+preview	        Sirve la build de producción de forma local para verificación.					

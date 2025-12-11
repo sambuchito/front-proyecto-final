@@ -6,7 +6,7 @@ import { useNavigate } from "react-router-dom";
 const AuthContext = createContext();
 
 // url base de la API de Node/Express
-const API_URL = 'http://localhost:4000/api/auth';
+const API_URL = import.meta.env.VITE_API_BASE_URL + '/auth';
 
 export const AuthProvider = ({ children }) => {
   const [token, setToken] = useState(localStorage.getItem("token") || null);
