@@ -1,0 +1,134 @@
+
+.projects {
+  background-color: var(--background-color);
+  padding: 32px 0;
+  margin-top: 12rem;
+  margin-bottom: 12rem;
+}
+
+.project-pic {
+  width: 65%;
+  height: 60%;
+  background-color: var(--background-color);
+}
+
+.projects-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background-color);
+}
+
+.projects-title {
+  text-align: center;
+  margin-bottom: 1.7rem;
+  background-color: var(--background-color);
+  color: var(--primary-color);
+}
+
+.project-card {
+  text-align: center;
+  width: 21.875rem;
+  padding: 1rem;
+  background-color: var(--background-color);
+}
+
+.project-card p {
+  padding: 0.4rem;
+  background-color: var(--background-color);
+}
+
+.project-title {
+  margin-bottom: var(--bottom-margin);
+  text-align: center;
+  background-color: var(--background-color);
+  color: var(--primary-color);
+}
+
+.project-details {
+  margin-bottom: var(--bottom-margin);
+  text-align: center;
+  color: var(--primary-color);
+}
+
+.project-card-container {
+  background-color: var(--background-color);
+  border-radius: 11px;
+  box-shadow: 0 3px 10px var(--primary-shadow);
+  padding: 20px;
+  margin: 10px;
+}
+
+.project-link {
+  display: inline-block;
+  padding: 0.65rem 2rem;
+  background-color: var(--background-color);
+  color: #ee0808;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  font-weight: 900;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.project-link:hover {
+  background-color: #d81a10;
+  transform: translateY(-2px);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.project-link:active {
+  background-color: #bb1209;
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.project-link:focus {
+  outline: 3px solid rgba(238, 27, 15, 0.4);
+  outline-offset: 3px;
+}
+
+
+@media (max-width: 768px) {
+  .projects-title {
+    font-size: 1.2rem;
+    margin-bottom: 0.9rem;
+  }
+  .projects-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 0 0.5rem;
+  }
+
+  .project-card {
+    width: 100%;
+    max-width: 17rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .project-pic {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 0.5rem;
+  }
+
+  .project-details {
+    display: none;
+  }
+
+  .project-title {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .project-link {
+    font-size: 0.7rem;
+    padding: 0.5rem 1.2rem;
+  }
+}

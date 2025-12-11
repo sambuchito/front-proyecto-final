@@ -1,0 +1,139 @@
+/* Contenedor principal de la sección */
+.comments-integration {
+    width: 100%;
+    max-width: 600px;
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-top: 2px solid var(--secondary-color);
+    background-color: var(--background-color);
+}
+
+.comments-integration h3 {
+    font-size: 1.8rem;
+    font-weight: var(--bold-font);
+    margin-bottom: var(--bottom-margin-2);
+    color: var(--primary-color);
+    background-color: transparent;
+}
+
+.comments-integration p {
+    margin-bottom: var(--bottom-margin);
+    font-size: 1rem;
+    color: var(--primary-color);
+    background-color: transparent;
+}
+
+/* Formulario de Crear Comentario */
+.comment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border: 1px solid var(--primary-shadow);
+    border-radius: 8px;
+    background-color: var(--background-color);
+}
+
+.comment-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--primary-shadow);
+    border-radius: 4px;
+    resize: vertical;
+    min-height: 80px;
+    font-family: var(--font-family);
+    font-size: 1rem;
+    color: var(--primary-color);
+    background-color: var(--background-color);
+}
+
+.comment-form button[type="submit"] {
+    padding: 0.6rem 1.2rem;
+    font-size: 1rem;
+    font-weight: var(--bold-font);
+    color: var(--background-color);
+    background-color: var(--secondary-color);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+    max-width: 200px;
+}
+
+.comment-form button[type="submit"]:hover {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+/* Listado de Comentarios */
+.comment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.comment-item {
+    padding: 1rem;
+    border: 1px solid var(--primary-shadow);
+    border-radius: 8px;
+    background-color: var(--background-color);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.comment-item p {
+    font-size: 1rem;
+    line-height: var(--line-height);
+    margin-bottom: var(--bottom-margin);
+    background-color: transparent;
+}
+
+.comment-item small {
+    font-style: var(--secondary-font-style);
+    color: var(--primary-color);
+    opacity: 0.7;
+    background-color: transparent;
+    display: block;
+}
+
+/* Botones de UPDATE y DELETE */
+.comment-actions {
+    margin-top: 0.5rem;
+    display: flex;
+    gap: 0.5rem;
+    /* background-color: transparent; */
+}
+
+.comment-actions button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+    font-weight: var(--normal-font);
+    border: 1px solid transparent;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+/* Botón de Editar */
+.comment-actions button:first-child {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+.comment-actions button:first-child:hover {
+    background-color: var(--primary-color); 
+    color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+/* Botón de Borrar */
+.comment-actions button:last-child {
+    background-color: #dc3545;
+    color: white;
+}
+
+.comment-actions button:last-child:hover {
+    background-color: white;
+    color: #dc3545;
+    border-color: #dc3545;
+}

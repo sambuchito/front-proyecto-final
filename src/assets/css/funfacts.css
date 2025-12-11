@@ -1,0 +1,226 @@
+.funfacts-container {
+  min-height: 100vh;
+  padding: 4rem 2rem;
+  text-align: center;
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  background-image: url('../assets/img/horse-back.svg');
+}
+
+.funfacts-title {
+  font: var(--font-family);
+  font-size: 42px;
+  font-weight: var(--bolder-font);
+  background-color: var(--background-color);
+}
+
+.funfacts-image {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+}
+
+.funfact-card {
+  max-width: 600px;
+  background-color: var(--background-color);
+  border: 2px solid var(--secondary-color);
+  border-radius: 12px;
+  padding: 2rem;
+  font-size: 1.25rem;
+  box-shadow: 0 4px 15px var(--primary-shadow);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.funfact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px var(--secondary-shadow);
+}
+
+.funfacts-text {
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  overflow-wrap: break-word;
+  word-break: normal;
+  hyphens: auto;
+}
+
+.funfact-loading {
+  font-size: 1.2rem;
+  font-style: italic;
+  background-color: var(--background-color);
+  color: var(--primary-color);
+}
+
+.funfact-button {
+  padding: 0.75rem 1.5rem;
+  font: var(--font-family);
+  font-size: 1rem;
+  font-weight: var(--bold-font);
+  color: var(--background-color);
+  background-color: var(--secondary-color);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color var(--transition), transform var(--transition);
+}
+
+.funfact-button:hover {
+  background-color: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+/* Dark mode */
+body.dark-mode .funfact-card {
+  box-shadow: 0 4px 15px var(--secondary-shadow);
+  background-color: var(--background-color);
+}
+
+body.dark-mode .funfacts-container {
+  background-color: var(--background-color);
+  color: var(--primary-color);
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+}
+
+/* section img {
+  width: 200px;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  background-color: var(--background-color);
+} */
+
+.fun-back-img {
+  position: fixed;
+  bottom: 0;
+  left: 26rem;
+  width: 10rem;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 1;
+  background-color: transparent;
+}
+
+.fun-back-img-2 {
+  position: fixed;
+  bottom: 0;
+  right: 26rem;
+  width: 10rem;
+  height: auto;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 1;
+  background-color: transparent;
+  transform: rotateY(180deg);
+}
+
+@media (max-width: 1024px) {
+  .funfacts-container {
+    padding: 3rem 1.5rem;
+    gap: 1.5rem;
+  }
+
+  .funfacts-title {
+    font-size: 36px;
+  }
+
+  .funfact-card {
+    max-width: 500px;
+    padding: 1.5rem;
+    font-size: 1.1rem;
+  }
+
+  .funfact-button {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.95rem;
+  }
+
+  .fun-back-img {
+    width: 12rem;
+    left: 15rem;
+  }
+
+  .fun-back-img-2 {
+    width: 12rem;
+    right: 15rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .funfacts-container {
+    padding: 2rem 1rem;
+    gap: 1rem;
+  }
+
+  .funfacts-title {
+    font-size: 28px;
+  }
+
+  .funfact-card {
+    max-width: 90%;
+    font-size: 1rem;
+    padding: 1.2rem;
+  }
+
+  .funfact-button {
+    width: 80%;
+    max-width: 220px;
+    margin: 0 auto;
+    font-size: 0.95rem;
+  }
+
+  .fun-back-img {
+    position: fixed;
+    display: block;
+    left: 12rem;
+    margin-top: 1.2rem;
+    width: 7rem;
+  }
+
+  .fun-back-img-2 {
+    position: fixed;
+    display: block;
+    right: 12rem;
+    margin-top: 1.2rem;
+    width: 7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .funfacts-title {
+    font-size: 22px;
+  }
+
+  .funfact-card {
+    padding: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .funfact-button {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .fun-back-img {
+    width: 6rem;
+    margin-right: 15rem 0;
+  }
+
+  .fun-back-img-2 {
+    width: 6rem;
+    margin-left: 15rem;
+  }
+}
+
+
