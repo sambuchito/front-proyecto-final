@@ -50,7 +50,7 @@ export const AuthProvider = ({ children }) => {
 
             setToken(token);
 
-            //localStorage.setItem('token', token);
+            localStorage.setItem('token', token);
             localStorage.setItem('user', JSON.stringify(user));
             
             //setIsAuthenticated(true);

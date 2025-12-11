@@ -16,7 +16,8 @@ apiClient.interceptors.request.use(
         const token = localStorage.getItem('token'); 
 
         if (token) {
-            config.headers['Authorization'] = `Bearer ${token}`; 
+            config.headers['Authorization'] = `Bearer ${token}`;
+            console.log("Axios adjuntando token para:", config.url);
         }
 
         return config;
@@ -35,8 +36,8 @@ apiClient.interceptors.response.use(
         if (error.response && error.response.status === 401) {
             console.error("Token expirado o inválido. Cerrando sesión...");
             // si el token falla se puede forzar el logout aquí
-            // localStorage.removeItem('token');
-            // window.location.href = '/login'; 
+            localStorage.removeItem('token');
+            window.location.href = '/login'; 
         }
         return Promise.reject(error);
     }

@@ -41,7 +41,7 @@ const Comments = () => {
     // CREATE - POST /api/comments
     const handleCreateComment = async (e) => {
         e.preventDefault();
-        setError(null);
+        //setError(null);
 
         // doble chequeo autenticacion
         if (!isAuthenticated) {
@@ -50,8 +50,13 @@ const Comments = () => {
         }
 
         try {
+            const currentFunFactId = funFact._id;
+
+            const commentContent = newCommentText;
+
             const response = await apiClient.post('/comments', { 
-                content: newComment
+                content: commentContent,
+                funFactId: currentFunFactId,
             }); 
             
             setComments([...comments, response.data]);
